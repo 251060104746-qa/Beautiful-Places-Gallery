@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Photo Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="addTabIndex()">
+
+    <header>
+        <h1>Beautiful Places Gallery</h1>
+        <p>Explore beautiful places around the world.</p>
+    </header>
+
+    <main>
+        <div id="image">
+            Hover over or focus on an image to see it here!
+        </div>
+
+        <div class="gallery">
+
+            <figure
+                onmouseover="showImage(this.querySelector('img'))"
+                onmouseleave="hideImage()"
+                onfocus="showImage(this.querySelector('img'))"
+                onblur="hideImage()">
+
+                <img src="images/image1.jpg"
+                     alt="A beautiful beach with clear blue water">
+
+                <figcaption>Beautiful Beach</figcaption>
+            </figure>
+
+            <figure
+                onmouseover="showImage(this.querySelector('img'))"
+                onmouseleave="hideImage()"
+                onfocus="showImage(this.querySelector('img'))"
+                onblur="hideImage()">
+
+                <img src="images/image2.jpg"
+                     alt="A mountain covered with green trees">
+
+                <figcaption>Green Mountains</figcaption>
+            </figure>
+
+            <figure
+                onmouseover="showImage(this.querySelector('img'))"
+                onmouseleave="hideImage()"
+                onfocus="showImage(this.querySelector('img'))"
+                onblur="hideImage()">
+
+                <img src="images/image3.jpg"
+                     alt="A peaceful lake surrounded by mountains">
+
+                <figcaption>Peaceful Lake</figcaption>
+            </figure>
+
+            <figure
+                onmouseover="showImage(this.querySelector('img'))"
+                onmouseleave="hideImage()"
+                onfocus="showImage(this.querySelector('img'))"
+                onblur="hideImage()">
+
+                <img src="images/image4.jpg"
+                     alt="A city skyline illuminated at night">
+
+                <figcaption>City at Night</figcaption>
+            </figure>
+
+            <figure
+                onmouseover="showImage(this.querySelector('img'))"
+                onmouseleave="hideImage()"
+                onfocus="showImage(this.querySelector('img'))"
+                onblur="hideImage()">
+
+                <img src="images/image5.jpg"
+                     alt="A green forest with sunlight shining through trees">
+
+                <figcaption>Green Forest</figcaption>
+            </figure>
+
+            <figure
+                onmouseover="showImage(this.querySelector('img'))"
+                onmouseleave="hideImage()"
+                onfocus="showImage(this.querySelector('img'))"
+                onblur="hideImage()">
+
+                <img src="images/image6.jpg"
+                     alt="A beautiful sunset over the ocean">
+
+                <figcaption>Ocean Sunset</figcaption>
+            </figure>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>Interactive Photo Gallery - Final Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
